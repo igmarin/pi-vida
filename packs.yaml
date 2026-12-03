@@ -22,6 +22,5 @@ skills:
   deslop: owainlewis/agent-skills
   clarify: owainlewis/agent-skills
   requirements-clarifier: igmarin/agnostic-planning-skills
-  tdd: igmarin/elixir-phoenix-skills
   herdr: herdrdev/herdr
   github-issue: igmarin/agnostic-planning-skills

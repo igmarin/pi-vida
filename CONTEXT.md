@@ -10,7 +10,7 @@ Personal Pi Coding Agent harness: pick a vida, load the right extensions and ski
 |---|---|
 | **vida** | The language identity you launch: `rust`, `elixir`, `ruby`, or `python`. |
 | **profile** | `profiles/<vida>.yaml`, the extensions, skill packs, mantra, and tracker for a vida. |
-| **mantra** | Always-on skills every launch gets (listed in `profiles/<vida>.yaml`): `i-have-adhd`, `ponytail`, `ponytail-review`, `deslop`, `clarify`, `requirements-clarifier`, `tdd`, `herdr`. |
+| **mantra** | Always-on skills every launch gets (listed in `profiles/<vida>.yaml`): `i-have-adhd`, `ponytail`, `ponytail-review`, `deslop`, `clarify`, `requirements-clarifier`, `herdr`. |
 | **pack** | A group of optional skills for a vida (e.g. Rails skills), allowlisted in the profile. |
 | **tracker** | Where tickets are created (usually `github-issue`). |
 | **overlay** | `.pi/capabilities.yaml` in the target repo; turns capabilities on/off per project. |

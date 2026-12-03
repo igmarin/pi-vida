@@ -57,7 +57,7 @@ install-smoke:
     test "$(readlink "${link}")" = "{{root}}/bin/pi-vida" || { echo "install-smoke: ${link} -> $(readlink "${link}"), expected {{root}}/bin/pi-vida" >&2; exit 1; }
     tmp="$(mktemp -d)"
     trap 'rm -rf "${tmp}"' EXIT
-    for name in i-have-adhd ponytail ponytail-review deslop clarify requirements-clarifier tdd herdr github-issue; do
+    for name in i-have-adhd ponytail ponytail-review deslop clarify requirements-clarifier herdr github-issue; do
       mkdir -p "${tmp}/${name}"
       printf '%s\n' "# ${name}" >"${tmp}/${name}/SKILL.md"
     done
@@ -76,7 +76,7 @@ smoke:
     "$bin" --help >/dev/null
     tmp="$(mktemp -d)"
     trap 'rm -rf "${tmp}"' EXIT
-    for name in i-have-adhd ponytail ponytail-review deslop clarify requirements-clarifier tdd herdr \
+    for name in i-have-adhd ponytail ponytail-review deslop clarify requirements-clarifier herdr \
                 github-issue agnostic-planning-skills ruby-core-skills rails-agent-skills elixir-phoenix-skills; do
       mkdir -p "${tmp}/${name}"
       printf '%s\n' "# ${name}" >"${tmp}/${name}/SKILL.md"
@@ -245,7 +245,7 @@ smoke:
     rm -rf "${empty}"
 
     notrack="$(mktemp -d)"
-    for name in i-have-adhd ponytail ponytail-review deslop clarify requirements-clarifier tdd herdr; do
+    for name in i-have-adhd ponytail ponytail-review deslop clarify requirements-clarifier herdr; do
       mkdir -p "${notrack}/${name}"
       printf '%s\n' "# ${name}" >"${notrack}/${name}/SKILL.md"
     done
@@ -354,7 +354,7 @@ smoke:
     # genuinely fires and nothing else fails.
     doc_life_cwd="$(mktemp -d)"
     doc_packs_home="$(mktemp -d)"
-    for name in i-have-adhd ponytail ponytail-review deslop clarify requirements-clarifier tdd herdr github-issue; do
+    for name in i-have-adhd ponytail ponytail-review deslop clarify requirements-clarifier herdr github-issue; do
       cp -r "${tmp}/${name}" "${doc_packs_home}/${name}"
     done
     status=0
@@ -381,7 +381,7 @@ smoke:
     grep -q 'invalid overlay YAML' <<<"${out}"
     # (j3) doctor <life> with a missing required tracker path -> exit 2.
     doc_notrk_home="$(mktemp -d)"
-    for name in i-have-adhd ponytail ponytail-review deslop clarify requirements-clarifier tdd herdr; do
+    for name in i-have-adhd ponytail ponytail-review deslop clarify requirements-clarifier herdr; do
       cp -r "${tmp}/${name}" "${doc_notrk_home}/${name}"
     done
     status=0
@@ -976,7 +976,7 @@ smoke-rails repo='discover':
     fi
     tmp="$(mktemp -d)"
     trap 'rm -rf "${tmp}" ${fixture:+"${fixture}"}' EXIT
-    for name in i-have-adhd ponytail ponytail-review deslop clarify requirements-clarifier tdd herdr \
+    for name in i-have-adhd ponytail ponytail-review deslop clarify requirements-clarifier herdr \
                 github-issue ruby-core-skills rails-agent-skills; do
       mkdir -p "${tmp}/${name}"
       printf '%s\n' "# ${name}" >"${tmp}/${name}/SKILL.md"
